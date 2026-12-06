@@ -1,0 +1,785 @@
+PROLOGUE — THE WORLD BEFORE THE WAR
+Imagine Earth as we know it.
+
+Countries exist. Governments exist. Corporations compete for power. People live ordinary lives.
+
+But something is about to change everything.
+
+Something called First Light.
+
+It is the beginning of the VALORANT universe as we know it.
+
+CHAPTER 1 — FIRST LIGHT
+<AsyncImage query="VALORANT First Light radianite mysterious global flash cinematic artwork"/>
+
+1.1 The mysterious event
+First Light was a mysterious global event that affected both Alpha Earth and Omega Earth.
+
+One day, a strange flash spread across the planet. Electrical systems failed. The world experienced a massive blackout. Then, just as suddenly, everything returned to normal.
+
+But the world was no longer the same.
+
+Three major changes followed:
+
+Radianite became central to civilization. This mysterious substance became an incredibly valuable resource for energy, technology and scientific advancement.
+Radiants began appearing. Certain humans developed supernatural abilities.
+The world changed politically and technologically. Governments, corporations and secret organizations began competing over the new power.
+The exact cause of First Light remains unknown. It is also important to understand that Radianite existed before First Light; the event did not simply create the substance. <Cite refs={["turn962327search8","turn962327search9","turn962327search2"]}/>
+
+1.2 What exactly is Radianite?
+<AsyncImageGroup query={["VALORANT radianite glowing green crystals","VALORANT Kingdom radianite reactor facility","VALORANT radianite spike cinematic"]}/>
+
+Radianite is one of the most important elements in the entire universe.
+
+Think of it as a resource capable of powering extraordinary technology.
+
+It can be used in:
+
+Energy production.
+Advanced machinery.
+Scientific experiments.
+Powerful weapons.
+Technology that interacts with reality itself.
+Radianite is also connected to the emergence of Radiants.
+
+However, its full nature and origin remain mysterious.
+
+1.3 The Radiants
+<AsyncImageGroup query={["VALORANT Radiants Reyna Phoenix Jett Sage Neon Astra","VALORANT Radiant agents character artwork"]}/>
+
+Radiants are humans who possess supernatural abilities.
+
+They are not all the same. Each Radiant has different powers, personalities and origins.
+
+Some examples:
+
+Phoenix: Controls fire.
+Jett: Manipulates wind and air currents.
+Sage: Uses extraordinary healing and life-related abilities.
+Reyna: Absorbs life energy and grows stronger through it.
+Neon: Uses electrical energy.
+Astra: Manipulates cosmic energy.
+Skye: Uses nature-based abilities.
+Iso: Has extraordinary abilities associated with dimensional energy.
+Not every VALORANT agent is a Radiant. Some rely on technology, weapons, training or scientific inventions.
+
+This distinction becomes important later because the Protocol combines humans with very different abilities.
+
+CHAPTER 2 — KINGDOM: THE CORPORATION THAT CHANGED THE WORLD
+<AsyncImageGroup query={["VALORANT Kingdom corporation logo building","VALORANT Split Kingdom headquarters cinematic","VALORANT Icebox Kingdom radianite laboratory"]}/>
+
+2.1 The rise of Kingdom
+Following the rise of Radianite, one corporation became incredibly powerful.
+
+Its name was Kingdom Corporation.
+
+Kingdom became a major force in the Radianite economy. It developed technology, controlled facilities, conducted research and expanded into many areas of everyday life.
+
+Its influence can be seen throughout the world.
+
+Kingdom is involved in:
+
+Radianite research and production.
+Energy infrastructure.
+Advanced weapons and equipment.
+Industrial facilities.
+Security operations.
+Commercial products.
+Kingdom's logo appears across many VALORANT maps.
+
+2.2 Is Kingdom evil?
+Not necessarily.
+
+This is one of the interesting parts of VALORANT's story.
+
+Kingdom is not simply an evil organization that wants to destroy the world. It is a powerful corporation whose pursuit of resources, research and profit creates serious consequences.
+
+Its facilities are connected to several important incidents.
+
+The organization also has security forces, including K-SEC.
+
+2.3 Kingdom and the future
+Kingdom's involvement with Radianite becomes especially important when we discover that there is another Earth.
+
+And that other Earth has a serious problem:
+
+It is running out of Radianite.
+
+<Cite refs={["turn962327search2","turn962327search5"]}/>
+
+CHAPTER 3 — THE MIRRORVERSE: TWO EARTHS, ONE CONFLICT
+<AsyncImage query="VALORANT DUALITY cinematic Alpha Earth Omega Earth mirror agents Phoenix Phoenix" aspectRatio="16:9"/>
+
+This is where VALORANT's story becomes much bigger.
+
+For a long time, people on Alpha Earth believed they were living in an ordinary world.
+
+But there was another Earth.
+
+An Earth almost identical to theirs.
+
+An Earth containing another version of humanity.
+
+And an Earth containing another version of the VALORANT organization.
+
+3.1 Alpha Earth
+<badge color="success">Our main storyline</badge>
+
+Alpha Earth is the world where the original VALORANT Protocol operates.
+
+It is the primary setting of the story.
+
+Its people have access to Radianite, and its civilization has developed around the substance.
+
+The Alpha agents are trying to protect their world from threats, including attacks from another Earth.
+
+3.2 Omega Earth
+<badge color="warning">The mirror world</badge>
+
+<AsyncImage query="VALORANT Omega Earth Pearl underwater city cinematic environment" aspectRatio="16:9"/>
+
+Omega Earth is a parallel version of Earth.
+
+It has its own:
+
+Governments.
+Cities.
+Kingdom organization.
+VALORANT organization.
+Radiants.
+Technology.
+History.
+However, Omega has a major disadvantage.
+
+It faces a severe Radianite shortage.
+
+This creates a desperate situation for its civilization.
+
+Omega has advanced technology, but technological advancement cannot solve its resource problem.
+
+3.3 Why are the two Earths fighting?
+Imagine two worlds.
+
+One has the resource necessary to sustain its civilization.
+
+The other is running out of that same resource.
+
+Omega needs Radianite.
+
+Alpha has Radianite.
+
+Omega therefore sends teams to Alpha to obtain it.
+
+These operations are associated with the Spike.
+
+This is the central conflict behind the game's familiar attacker-versus-defender premise.
+
+But here's something important:
+
+The Omega agents aren't necessarily monsters or villains.
+
+They are people attempting to save their own civilization.
+
+From Alpha's perspective, Omega is stealing its resources and endangering its population.
+
+From Omega's perspective, it is fighting for survival.
+
+Both sides have reasons to believe they are doing the right thing. <Cite refs={["turn962327search2","turn962327search14","turn962327search12"]}/>
+
+CHAPTER 4 — THE SPIKE: A WEAPON OR A LIFELINE?
+<AsyncImageGroup query={["VALORANT Spike device close up","VALORANT DUALITY Spike cinematic Morocco","VALORANT Venice floating city explosion cinematic"]}/>
+
+The Spike is one of the most recognizable objects in VALORANT.
+
+But its significance goes far beyond gameplay.
+
+It is a device used in operations involving Radianite.
+
+Its activation can cause enormous destruction and reality-distorting effects.
+
+4.1 The Venice Incident
+The first major event shown in the original VALORANT cinematic storyline happens in Venice.
+
+In the cinematic DUELISTS, Phoenix and Jett pursue an enemy carrying a mysterious package.
+
+The situation escalates.
+
+The package is activated, resulting in a catastrophic event that causes part of Venice to rise into the sky.
+
+This incident is extremely important.
+
+It reveals that Radianite-powered technology can have devastating consequences.
+
+4.2 The discovery
+Following the incident, the VALORANT Protocol investigates.
+
+They discover another device at a Kingdom facility in Morocco.
+
+This leads to the events of the DUALITY cinematic.
+
+The agents discover something terrifying.
+
+Their enemies look exactly like them.
+
+The enemies are alternate versions of themselves.
+
+The mirrorverse conflict is no longer a theory.
+
+It is real.
+
+<Cite refs={["turn962327search14","turn962327search10"]}/>
+
+CHAPTER 5 — THE VALORANT PROTOCOL
+<AsyncImage query="VALORANT Protocol agents assembled group official cinematic artwork" aspectRatio="16:9"/>
+
+5.1 The organization
+The VALORANT Protocol is a secret organization created to respond to the dangers that emerged after First Light.
+
+Its mission is to protect Alpha Earth from threats involving Radianite and other dangerous situations.
+
+It recruits people from different countries, backgrounds and professions.
+
+Some are Radiants.
+
+Others are highly trained humans who use advanced technology.
+
+Some have military experience. Others have criminal backgrounds, scientific knowledge or mysterious pasts.
+
+The organization is not a normal military force. It is a specialized team operating secretly.
+
+5.2 The founding members
+Three especially important figures in the Protocol's early history are:
+
+<row align=start gap={3}> <AsyncImage query="VALORANT Brimstone official agent portrait" aspectRatio="3:4" maxWidth="104px"/> <box flex="1" gap={1}> **Brimstone — Agent 01**
+
+
+The Protocol's leader. An experienced soldier who provides strategic direction and leadership.
+</box> </row> <row align=start gap={3}> <AsyncImage query="VALORANT Viper official agent portrait" aspectRatio="3:4" maxWidth="104px"/> <box flex="1" gap={1}> **Viper — Agent 02**
+
+
+One of the earliest members and Brimstone's second-in-command. A brilliant scientist with a dark and complicated history.
+</box> </row> <row align=start gap={3}> <AsyncImage query="VALORANT Omen official agent portrait" aspectRatio="3:4" maxWidth="104px"/> <box flex="1" gap={1}> **Omen — Agent 03**
+
+
+A mysterious figure who played an important role in the Protocol's founding. His past is one of the greatest mysteries in the story.
+</box> </row>
+
+The early Protocol kept information compartmentalized. Even its own agents did not necessarily know everything about the organization or its enemies. <Cite refs={["turn962327search11","turn962327search3"]}/>
+
+5.3 Agent recruitment
+The Protocol assigns numbers to agents based on their recruitment order.
+
+Here are some particularly important early recruits:
+
+
+Number	Agent
+01	Brimstone
+02	Viper
+03	Omen
+04	Killjoy
+05	Cypher
+06	Sova
+07	Sage
+08	Missing/unknown status
+09	Jett
+10	Phoenix
+The number 08 is especially interesting because the agent associated with that position was reported absent indefinitely.
+
+It is one of the early mysteries surrounding the Protocol.
+
+CHAPTER 6 — THE MIRROR ORGANIZATION: VALORANT LEGION
+<AsyncImage query="VALORANT Omega Earth mirror agents VALORANT Legion cinematic" aspectRatio="16:9"/>
+
+If Alpha has the VALORANT Protocol, Omega has its own organization.
+
+It is called the VALORANT Legion.
+
+Both organizations are made up of people who are essentially counterparts of one another.
+
+However, they do not necessarily share the same personalities, histories or motivations.
+
+Consider the implications:
+
+Alpha Phoenix and Omega Phoenix are different individuals.
+Alpha Jett and Omega Jett are different individuals.
+Alpha Brimstone and Omega Brimstone belong to different versions of reality.
+They may look identical, but they have lived different lives.
+
+This is why the mirrorverse is such an important part of VALORANT.
+
+It creates a conflict in which agents are sometimes forced to confront alternate versions of themselves.
+
+CHAPTER 7 — THE AGENTS: THE PEOPLE BEHIND THE WAR
+This chapter covers the central characters and their place in the universe. Their personal histories are not all equally well documented, so some descriptions are intentionally broad.
+
+7.1 The original generation
+<box gap={3}> <row align=start gap={3}> <AsyncImage query="VALORANT Brimstone agent portrait" aspectRatio="3:4" maxWidth="104px"/> <box flex="1" gap={1}> **BRIMSTONE — The Commander**
+
+
+  Nationality: United States
+
+  Role: Leader of the VALORANT Protocol.
+
+  Brimstone is disciplined, experienced and responsible for coordinating the agents. He treats the organization as a serious mission rather than a game.
+</box>
+</row> <divider color="subtle"/> <row align=start gap={3}> <AsyncImage query="VALORANT Viper agent portrait" aspectRatio="3:4" maxWidth="104px"/> <box flex="1" gap={1}> **VIPER — The Scientist**
+
+
+  Nationality: United States
+
+  Role: Scientist and tactical specialist.
+
+  Viper uses poisonous chemicals and advanced equipment. Her history with Brimstone and Omen is particularly important. Her personality is cold, guarded and often intimidating.
+</box>
+</row> <divider color="subtle"/> <row align=start gap={3}> <AsyncImage query="VALORANT Omen agent portrait" aspectRatio="3:4" maxWidth="104px"/> <box flex="1" gap={1}> **OMEN — The Forgotten Man**
+
+
+  Nationality: Unknown
+
+  Role: Mysterious supernatural agent.
+
+  Omen is connected to shadows and teleportation. He has fragmented memories and struggles to understand what happened to him. His former identity and transformation remain major mysteries.
+</box>
+</row> <divider color="subtle"/> <row align=start gap={3}> <AsyncImage query="VALORANT Killjoy agent portrait" aspectRatio="3:4" maxWidth="104px"/> <box flex="1" gap={1}> **KILLJOY — The Inventor**
+
+
+  Nationality: Germany
+
+  Role: Engineer and technological genius.
+
+  Killjoy develops machines, turrets and other advanced technology. She is one of the Protocol's most important technical minds.
+</box>
+</row> <divider color="subtle"/> <row align=start gap={3}> <AsyncImage query="VALORANT Cypher agent portrait" aspectRatio="3:4" maxWidth="104px"/> <box flex="1" gap={1}> **CYPHER — The Information Broker**
+
+
+  Nationality: Morocco
+
+  Role: Surveillance and intelligence.
+
+  Cypher is a master of information gathering. He knows secrets about many people, but his own personal life is surrounded by mystery.
+</box>
+</row> <divider color="subtle"/> <row align=start gap={3}> <AsyncImage query="VALORANT Sova agent portrait" aspectRatio="3:4" maxWidth="104px"/> <box flex="1" gap={1}> **SOVA — The Hunter**
+
+
+  Nationality: Russia
+
+  Role: Reconnaissance specialist.
+
+  Sova is a skilled tracker and hunter. He is loyal to the Protocol and possesses exceptional tactical awareness.
+</box>
+</row> <divider color="subtle"/> <row align=start gap={3}> <AsyncImage query="VALORANT Sage agent portrait" aspectRatio="3:4" maxWidth="104px"/> <box flex="1" gap={1}> **SAGE — The Healer**
+
+
+  Nationality: China
+
+  Role: Radiant and healer.
+
+  Sage has extraordinary healing and resurrection-related powers. She is respected within the Protocol and is considered a potential leader.
+</box>
+</row> <divider color="subtle"/> <row align=start gap={3}> <AsyncImage query="VALORANT Jett agent portrait" aspectRatio="3:4" maxWidth="104px"/> <box flex="1" gap={1}> **JETT — The Wind Radiant**
+
+
+  Nationality: South Korea
+
+  Role: Agile combat specialist.
+
+  Jett is confident, competitive and independent. Her powers allow her to manipulate wind and move with extraordinary speed.
+</box>
+</row> <divider color="subtle"/> <row align=start gap={3}> <AsyncImage query="VALORANT Phoenix agent portrait" aspectRatio="3:4" maxWidth="104px"/> <box flex="1" gap={1}> **PHOENIX — The Fire Radiant**
+
+
+  Nationality: United Kingdom
+
+  Role: Fire-powered combatant.
+
+  Phoenix is energetic and confident. He manipulates fire and was one of the first agents introduced in the game's cinematic storyline.
+</box>
+</row> </box>
+
+7.2 The other major agents
+<grid columns={2} gap={3}> <grid-item> <AsyncImage query="VALORANT Reyna official portrait" aspectRatio="5:4"/> **Reyna**
+
+
+Mexican Radiant. Her powers involve consuming life energy. She has a fiercely protective side, particularly concerning her sister.
+</grid-item> <grid-item> <AsyncImage query="VALORANT Raze official portrait" aspectRatio="5:4"/> **Raze**
+
+
+Brazilian explosives expert. A creative engineer and enthusiastic combatant.
+</grid-item> <grid-item> <AsyncImage query="VALORANT Breach official portrait" aspectRatio="5:4"/> **Breach**
+
+
+Swedish fighter with mechanical arms and seismic abilities. Has a criminal background.
+</grid-item> <grid-item> <AsyncImage query="VALORANT Skye official portrait" aspectRatio="5:4"/> **Skye**
+
+
+Australian Radiant who uses nature-based abilities and animal-like manifestations.
+</grid-item> <grid-item> <AsyncImage query="VALORANT Yoru official portrait" aspectRatio="5:4"/> **Yoru**
+
+
+Japanese Radiant with dimensional abilities. His connection to ancient Japanese history and the mysterious samurai mask is important.
+</grid-item> <grid-item> <AsyncImage query="VALORANT Astra official portrait" aspectRatio="5:4"/> **Astra**
+
+
+Ghanaian Radiant who manipulates cosmic energy and interacts with a mysterious astral realm.
+</grid-item> <grid-item> <AsyncImage query="VALORANT KAYO official portrait" aspectRatio="5:4"/> **KAY/O**
+
+
+A robotic combatant from a future involving a war between humans and Radiants. His history is connected to an alternate timeline.
+</grid-item> <grid-item> <AsyncImage query="VALORANT Chamber official portrait" aspectRatio="5:4"/> **Chamber**
+
+
+French weapons designer and businessman. His actions and dealings are deeply connected to the conflict between Earths.
+</grid-item> <grid-item> <AsyncImage query="VALORANT Neon official portrait" aspectRatio="5:4"/> **Neon**
+
+
+Filipino Radiant with extraordinary electrical powers. Her abilities make her important to the Protocol's understanding of Radianite-related energy.
+</grid-item> <grid-item> <AsyncImage query="VALORANT Fade official portrait" aspectRatio="5:4"/> **Fade**
+
+
+Turkish agent with nightmare-related abilities. She possesses information that makes her particularly dangerous as an intelligence specialist.
+</grid-item> <grid-item> <AsyncImage query="VALORANT Harbor official portrait" aspectRatio="5:4"/> **Harbor**
+
+
+Indian agent who discovers an ancient artifact connected to powerful water-manipulating abilities.
+</grid-item> <grid-item> <AsyncImage query="VALORANT Gekko official portrait" aspectRatio="5:4"/> **Gekko**
+
+
+American agent from Los Angeles who works with his unusual companions, the creatures known as his buddies.
+</grid-item> <grid-item> <AsyncImage query="VALORANT Deadlock official portrait" aspectRatio="5:4"/> **Deadlock**
+
+
+Norwegian agent with a history involving dangerous experiments and advanced technology.
+</grid-item> <grid-item> <AsyncImage query="VALORANT Iso official portrait" aspectRatio="5:4"/> **Iso**
+
+
+Chinese contract operative with unusual dimensional combat abilities.
+</grid-item> <grid-item> <AsyncImage query="VALORANT Clove official portrait" aspectRatio="5:4"/> **Clove**
+
+
+Scottish Radiant whose abilities involve death and returning to life.
+</grid-item> <grid-item> <AsyncImage query="VALORANT Vyse official portrait" aspectRatio="5:4"/> **Vyse**
+
+
+A mysterious metallic Radiant with powerful control over metal.
+</grid-item> <grid-item> <AsyncImage query="VALORANT Tejo official portrait" aspectRatio="5:4"/> **Tejo**
+
+
+Colombian intelligence specialist with a background in covert operations.
+</grid-item> <grid-item> <AsyncImage query="VALORANT Waylay official portrait" aspectRatio="5:4"/> **Waylay**
+
+
+Thai Radiant whose abilities are associated with light and refractive energy.
+</grid-item> </grid>
+
+Other later additions include Veto, Miks and additional agents introduced as the story develops. Agent histories and relationships continue to evolve, so the roster should not be treated as a complete account of the narrative.
+
+CHAPTER 8 — THE BIGGEST CHARACTER MYSTERIES
+These are some of the most interesting storylines in VALORANT.
+
+8.1 Omen's forgotten identity
+<AsyncImage query="VALORANT Omen cinematic dark mysterious artwork"/>
+
+Omen is one of the most mysterious characters.
+
+He remembers fragments of a previous existence, but not everything.
+
+His body and abilities are unlike those of an ordinary human.
+
+His dialogue suggests that something terrible happened to him.
+
+Viper appears to have knowledge of his past, and their relationship suggests that she may have been involved in events surrounding his transformation.
+
+The biggest unanswered questions:
+
+Who was Omen before his transformation?
+What happened to his original body?
+What exactly caused his current condition?
+What is Viper hiding about his past?
+There are fan theories about his former identity, but they should not be mistaken for confirmed answers.
+
+8.2 Reyna and her sister
+<AsyncImage query="VALORANT Reyna cinematic artwork soul energy"/>
+
+Reyna is not simply a Radiant who enjoys fighting.
+
+She has a deeply personal motivation.
+
+Her sister is extremely important to her.
+
+Reyna's abilities involve consuming life energy, and her dialogue suggests that she is deeply concerned with the survival and wellbeing of her sister.
+
+This adds another dimension to her character.
+
+She is aggressive toward her enemies, but her actions are connected to a desire to protect someone she loves.
+
+8.3 Yoru and the samurai mask
+<AsyncImage query="VALORANT Yoru Icebox samurai mask lore cinematic"/>
+
+Yoru is connected to an ancient Japanese mystery.
+
+His dimensional abilities are associated with a strange mask and an old samurai suit.
+
+His investigation takes him to Icebox, where he finds a connection to an ancient object.
+
+The story suggests that Radianite and supernatural phenomena existed long before the modern First Light event.
+
+This is important because it challenges the idea that supernatural events began only in the modern era.
+
+8.4 Chamber's secret plans
+<AsyncImage query="VALORANT Chamber cinematic Fracture facility artwork"/>
+
+Chamber is one of the most complicated members of the Protocol.
+
+He has connections to advanced weaponry, financial interests and events surrounding Fracture.
+
+His actions helped create circumstances that affected the relationship between Alpha and Omega.
+
+He is not simply a loyal soldier following orders.
+
+He has his own plans.
+
+His motivations are tied to a much bigger story involving the future of both Earths.
+
+8.5 KAY/O and the Radiant war
+<AsyncImage query="VALORANT KAYO cinematic future war artwork"/>
+
+KAY/O comes from a future in which humans and Radiants were involved in a devastating war.
+
+He was designed as a machine capable of fighting Radiants.
+
+His memories provide glimpses of a possible future where the relationship between ordinary humans and Radiants becomes catastrophic.
+
+This raises an enormous question:
+
+Is the war between Alpha and Omega leading humanity toward that future?
+
+KAY/O's existence suggests that the danger is real, although his future does not necessarily mean the same events must happen in the present.
+
+CHAPTER 9 — THE MOST IMPORTANT CINEMATICS
+<AsyncImageGroup query={["VALORANT Duelists cinematic Phoenix Jett","VALORANT Duality cinematic Phoenix mirror","VALORANT Revelation cinematic agents","VALORANT Reckoning cinematic official artwork"]}/>
+
+The cinematics are the closest thing VALORANT has to traditional movie chapters.
+
+Here is a useful viewing order of the major story cinematics.
+
+
+Cinematic	Importance
+DUELISTS	Introduces Phoenix, Jett and the Venice Incident
+RETAKE	Shows Protocol agents working together
+DUALITY	Reveals the mirror Earth
+WARM UP	Explores agent relationships and character interactions
+SHATTERED	Develops the conflict and the agents' world
+REVELATION	Major story developments
+UNMADE	Explores further character and world mysteries
+RECKONING	Advances the overarching conflict
+RISE AND FALL	A later chapter in the evolving story
+These are not all equally focused on the central plot. Some are more character-driven, while others provide major narrative revelations. <Cite refs={["turn962327search10","turn962327search15"]}/>
+
+CHAPTER 10 — THE MAPS: PLACES WHERE HISTORY HAPPENED
+In VALORANT, maps aren't just locations for battles.
+
+Many of them contain pieces of the story.
+
+They show Kingdom facilities, Radianite experiments, ancient artifacts, Omega civilization and the consequences of the conflict.
+
+<box gap={3}> <row align=start gap={3}> <AsyncImage query="VALORANT Ascent map Venice floating city" aspectRatio="5:4" maxWidth="116px"/> <box flex="1" gap={1}> **ASCENT — The Venice Incident**
+
+
+  A portion of Venice was lifted into the sky following the Radianite explosion. One of the most important locations in the original story.
+</box>
+</row> <divider color="subtle"/> <row align=start gap={3}> <AsyncImage query="VALORANT Bind map Morocco Kingdom facility" aspectRatio="5:4" maxWidth="116px"/> <box flex="1" gap={1}> **BIND — Kingdom's Research**
+
+
+  Located in Morocco. Connected to Kingdom facilities and the early investigation into the Spike.
+</box>
+</row> <divider color="subtle"/> <row align=start gap={3}> <AsyncImage query="VALORANT Split map Kingdom headquarters Tokyo" aspectRatio="5:4" maxWidth="116px"/> <box flex="1" gap={1}> **SPLIT — Kingdom's Headquarters**
+
+
+  Located in Tokyo, Japan. A major symbol of Kingdom's influence.
+</box>
+</row> <divider color="subtle"/> <row align=start gap={3}> <AsyncImage query="VALORANT Icebox map snowy Kingdom facility" aspectRatio="5:4" maxWidth="116px"/> <box flex="1" gap={1}> **ICEBOX — The Ancient Mask**
+
+
+  Located in Russia. Connected to Kingdom research and Yoru's investigation of the mysterious samurai mask.
+</box>
+</row> <divider color="subtle"/> <row align=start gap={3}> <AsyncImage query="VALORANT Haven map three sites monastery" aspectRatio="5:4" maxWidth="116px"/> <box flex="1" gap={1}> **HAVEN — Ancient Structures**
+
+
+  Located in Bhutan. Its ancient architecture provides a contrast to the modern technological world.
+</box>
+</row> <divider color="subtle"/> <row align=start gap={3}> <AsyncImage query="VALORANT Fracture map divided research facility" aspectRatio="5:4" maxWidth="116px"/> <box flex="1" gap={1}> **FRACTURE — The Divided Facility**
+
+
+  A research facility in New Mexico. Extremely important to Chamber's storyline and the history of Radianite experimentation.
+</box>
+</row> <divider color="subtle"/> <row align=start gap={3}> <AsyncImage query="VALORANT Pearl Omega Earth underwater city" aspectRatio="5:4" maxWidth="116px"/> <box flex="1" gap={1}> **PEARL — Omega Earth**
+
+
+  A major location on Omega Earth. Its underwater city and museum contain clues about Omega's history.
+</box>
+</row> <divider color="subtle"/> <row align=start gap={3}> <AsyncImage query="VALORANT Lotus map ancient Indian temple" aspectRatio="5:4" maxWidth="116px"/> <box flex="1" gap={1}> **LOTUS — Ancient Technology**
+
+
+  An ancient site in India, connected to mysterious technology and the history of powerful artifacts.
+</box>
+</row> <divider color="subtle"/> <row align=start gap={3}> <AsyncImage query="VALORANT Sunset map Los Angeles Kingdom facility" aspectRatio="5:4" maxWidth="116px"/> <box flex="1" gap={1}> **SUNSET — Kingdom's Influence**
+
+
+  Located in Los Angeles. Shows the presence of Kingdom in everyday civilization.
+</box>
+</row> <divider color="subtle"/> <row align=start gap={3}> <AsyncImage query="VALORANT Abyss map secret facility" aspectRatio="5:4" maxWidth="116px"/> <box flex="1" gap={1}> **ABYSS — A Secretive Location**
+
+
+  A dangerous location associated with secretive operations and mysterious organizations.
+</box>
+</row> <divider color="subtle"/> <row align=start gap={3}> <AsyncImage query="VALORANT Corrode map desert facility" aspectRatio="5:4" maxWidth="116px"/> <box flex="1" gap={1}> **CORRODE — A New Chapter**
+
+
+  A later addition to the map roster, with its own environmental storytelling and location-specific mysteries.
+</box>
+</row> <divider color="subtle"/> <row align=start gap={3}> <AsyncImage query="VALORANT Summit map snowy mountain academy" aspectRatio="5:4" maxWidth="116px"/> <box flex="1" gap={1}> **SUMMIT — Radiant Training**
+
+
+  Associated with the Yue Yuan Men Radiant Training Academy and newer developments in the world.
+</box>
+</row> </box>
+
+These locations have different levels of direct narrative importance. The map environments and their in-game messages are worth investigating rather than assuming every environmental detail is a major plot event. <Cite refs={["turn962327search1","turn962327search0","turn962327search15"]}/>
+
+CHAPTER 11 — OTHER ORGANIZATIONS
+Kingdom and the VALORANT Protocol aren't the only organizations in this universe.
+
+
+Organization	What it does
+Kingdom	Global corporation involved in Radianite and technology
+VALORANT Protocol	Protects Alpha Earth
+VALORANT Legion	Omega's counterpart organization
+K-SEC	Kingdom's security organization
+ATLAS	Omega organization involved in interdimensional security
+REALM	Organization involved in recovering artifacts from the black market
+Scions of Hourglass	Secretive group connected to the history and secrecy of Radianite
+These organizations make the world much bigger than the conflict between two teams. <Cite refs={["turn962327search1","turn962327search3"]}/>
+
+CHAPTER 12 — THE BIGGEST QUESTIONS IN VALORANT
+<AsyncImage query="VALORANT cinematic mysterious cosmic universe radianite mirror earth artwork" aspectRatio="16:9"/>
+
+Even after all these revelations, the VALORANT universe still has many unanswered questions.
+
+Here are some of the biggest.
+
+1. What actually caused First Light?
+
+We know what happened afterward, but its precise origin remains unknown.
+
+2. Where did Radianite originally come from?
+
+It existed before First Light. Its ultimate origin remains a mystery.
+
+3. Why are there two Earths?
+
+The mirrorverse exists, but its deeper origin and full structure remain unexplained.
+
+4. Can Alpha and Omega coexist peacefully?
+
+Could the two civilizations share Radianite instead of fighting over it?
+
+5. What happened to Omen?
+
+His former identity, transformation and missing memories remain a major mystery.
+
+6. What was Chamber really trying to accomplish?
+
+His involvement in events surrounding Fracture makes him an important character in the larger conflict.
+
+7. What happened in KAY/O's future?
+
+Can the terrible Radiant war he remembers be prevented?
+
+8. Who are the Guardians?
+
+Mysterious beings mentioned in the wider universe, with connections to events beyond ordinary human understanding.
+
+9. What is the true nature of the Scions of Hourglass?
+
+Their relationship with Radianite and the history of the world remains an important area of investigation.
+
+CHAPTER 13 — THE TRUE MEANING OF VALORANT
+At first glance, VALORANT seems like a story about special agents fighting one another.
+
+But the deeper story is about something much more interesting.
+
+Two civilizations are fighting over a resource that both need.
+
+One civilization believes it is defending its home.
+
+The other believes it is saving its people.
+
+The Radiants are trying to find their place in a world that has changed.
+
+Kingdom wants to maintain its influence.
+
+The Protocol is attempting to prevent disasters.
+
+And somewhere in the middle of everything are individuals who have their own secrets, fears, relationships and ambitions.
+
+The story is not simply good versus evil.
+
+It is about survival, identity, sacrifice, power and the consequences of technological advancement.
+
+Perhaps the most important question in VALORANT is not which Earth will win.
+
+It is whether either Earth can survive the conflict without destroying what makes it worth saving.
+
+APPENDIX A — THE COMPLETE LORE WATCHING ORDER
+If you want to experience the story yourself, I recommend following this progression:
+
+DUELISTS
+RETAKE
+DUALITY
+WARM UP
+SHATTERED
+REVELATION
+UNMADE
+RECKONING
+RISE AND FALL
+Then investigate the agent-specific cinematics, trailers, map lore and in-game communications.
+
+The chronology of events isn't always the same as the order Riot releases the cinematics, so use the timeline as a viewing guide rather than assuming every video happens immediately after the previous one.
+
+APPENDIX B — WHERE TO READ MORE
+These are useful lore resources:
+
+<Link ref="turn962327search7" title="VALORANT Lore Wiki"/> — A huge collection of lore articles.
+
+<Link ref="turn962327search2" title="VALORANT Universe"/> — Background on the world, First Light and mirrorverse.
+
+<Link ref="turn962327search3" title="VALORANT Protocol"/> — The organization's history.
+
+<Link ref="turn962327search10" title="Main Cinematics"/> — Major cinematic story chapters.
+
+<Link ref="turn962327search14" title="Riot Games: The Story of VALORANT So Far"/> — Official explanation from Riot's Creative Director.
+
+THE NEXT VOLUME
+There is still a lot more to explore. A genuinely complete lore encyclopedia would need individual chapters for every agent, every important relationship, every cinematic, every map's hidden messages and every major timeline event.
+
+I would split that into four volumes:
+
+<box border radius="lg" gap={3} padding={3}> <box gap={1}> <badge color="success">Volume I · The foundations</badge> **The World of VALORANT**
+
+
+First Light, Radianite, Radiants, Kingdom, Alpha Earth, Omega Earth and the history of the Protocol.
+</box> <divider color="subtle"/> <box gap={1}> <badge color="info">Volume II · The people</badge> **The Complete Agent Encyclopedia**
+
+
+Every agent's backstory, nationality, powers, relationships, rivalries, secrets and connections.
+</box> <divider color="subtle"/> <box gap={1}> <badge color="discovery">Volume III · The mysteries</badge> **The Hidden History**
+
+
+Omen, Viper, Chamber, Reyna, Yoru, KAY/O, Scions of Hourglass, the Guardians and the mysteries behind the mirrorverse.
+</box> <divider color="subtle"/> <box gap={1}> <badge color="warning">Volume IV · The complete timeline</badge> **The War Between Worlds**
+
+
+Every major cinematic, mission, map, important event and revelation in chronological order, including newer lore.
+</box> </box>
+
+My recommendation: Read Volume II next. The agents' individual histories and relationships are where VALORANT becomes a genuinely interesting character-driven story.
